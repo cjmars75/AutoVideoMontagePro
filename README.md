@@ -1,3 +1,5 @@
+
+<img width="960" height="542" alt="Bildschirmfoto 2026-12-25 um 18 05 59" src="https://github.com/user-attachments/assets/c6a802a3-9466-44ad-9e04-432630729f26" />
 # Auto Video Montage Pro (Generation 4 / v4.2) 🎬
 
 **Cross-Platform AI Video Editing & Rough-Cut Assembly Assistant for macOS & Windows x64**
